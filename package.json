@@ -1,0 +1,13 @@
+{
+  "name": "minijoguinho",
+  "version": "1.0.0",
+  "description": "Pequeno jogo para treino",
+  "main": "Game.js",
+  "scripts": {},
+  "keywords": [
+    "jogo",
+    "javascript"
+  ],
+  "author": "Vimat",
+  "license": "ISC"
+}
