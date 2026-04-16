@@ -1,5 +1,5 @@
 import { GameBuilder } from "./GameBuilder.js";
-import { Figure } from "./Figure.js";
+import { Pointable } from "./Pointable.js";
 
 
 export class Game extends GameBuilder {

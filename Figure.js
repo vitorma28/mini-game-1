@@ -1,29 +1,34 @@
-export class Figure {
-    #x = 0;
-    #y = 0;
+import { Pointable } from "./Pointable";
 
-    constructor(x, y) {
-        this.#x = x;
-        this.#y = y;
+
+export class Figure extends Pointable {
+    #width = 0;
+    #height = 0;
+
+    constructor(x, y, width, height) {
+        this.x = x;
+        this.y = y;
+        this.#width = width;
+        this.#height = height;
     }
 
-    get x() {
-        return this.#x;
+    get height() {
+        return this.#height;
     }
 
-    set x(value) {
+    set height(value) {
         if (typeof value != 'number') return;
 
-        this.#x = x;
+        this.#height = value;
     }
 
-    get y() {
-        return this.#y;
+    get width() {
+        return this.#width;
     }
 
-    set y(value) {
+    set width(value) {
         if (typeof value != 'number') return;
-
-        this.#y = y;
+        
+        this.#width = value;
     }
 }
